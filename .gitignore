@@ -1,0 +1,9 @@
+Engine/.venv/
+**/__pycache__/
+*.py[cod]
+startup-error.txt
+Signatures/db/*.mdb
+Signatures/update/update.cfg
+Signatures/update/whitelist.txt
+Signatures/update/**/*.zip
+Win Defender 2.exe
